@@ -101,6 +101,17 @@
       <div class="bootstrap-bar" aria-hidden="true"></div>
     </div>
   </div>
+  <script>
+    try {
+      if (localStorage.getItem('ricewater-language') === 'en') {
+        document.documentElement.lang = 'en';
+        document.title = 'Rice Field Monitoring System';
+        document.querySelector('#bootstrap-loading h1').textContent = 'Rice Field Monitoring System';
+        document.querySelector('#bootstrap-loading img').alt = 'Rice Field Monitoring System logo';
+        document.querySelector('#bootstrap-loading .bootstrap-status').textContent = 'Downloading the app. The first launch may take a little while…';
+      }
+    } catch (_) { /* Keep the default language if storage is unavailable. */ }
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
