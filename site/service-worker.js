@@ -1,6 +1,6 @@
 'use strict';
 
-const VERSION = '0.11.0+43';
+const VERSION = '0.11.0+45';
 const CACHE = `ricewater-sentinel-${VERSION}`;
 const CORE = [
   './',
